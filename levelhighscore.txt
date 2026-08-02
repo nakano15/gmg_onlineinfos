@@ -1,4 +1,4 @@
 MemberID    |IsMonster(y/n)  |Level  |Headgear      |Technique      |GuildName        |MemberName
-16          |n               |100    |-1            |0              |Test 1           |
+33          |n               |100    |-1            |0              |Test 1           |Da Leader
 2           |y               |75     |425           |0              |My Test          |
 25          |n               |40     |-1            |0              |The one Tested   |Ms Healer.
